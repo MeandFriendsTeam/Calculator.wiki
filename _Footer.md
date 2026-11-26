@@ -1,0 +1,1 @@
+No Copyright ©️ MeAndFriendsTeam 2026-
